@@ -1,0 +1,8 @@
+config/paths.env
+__pycache__/
+*.pyc
+logs/
+*.out
+poster/img/
+poster/*.pptx
+poster/*.pdf

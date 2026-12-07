@@ -1,0 +1,14 @@
+mineral,US_supply_t_per_yr_2020_24_mean,cap30_t,cap10_t,basis
+Aluminum,7248000.0,2147220.0,715740.0,primary + old-scrap secondary production + crude/semi imports (kt->t)
+Cobalt,12568.0,3723.3,1241.1,mine + secondary + imports
+Gallium,9.4,2.8,0.9,primary production (0) + metal imports (kg->t)
+Graphite,62340.0,18468.2,6156.1,natural graphite: mine (0) + imports; synthetic not in USGS MCS
+Lithium,16022.2,4746.6,1582.2,imports only (US production withheld) x 5.323 Li->LCE (Van Roijen intensity taken as compound/LCE basis)
+Manganese,695000.0,205893.8,68631.2,"apparent consumption, Mn content (no US mine production)"
+Nickel,223800.0,66300.8,22100.3,mine + secondary + primary imports
+Silicon,248400.0,73588.5,24529.5,ferrosilicon + silicon metal imports (production withheld)
+Tin,40740.0,12069.2,4023.1,old-scrap secondary + refined imports
+Titanium,29300.0,8680.1,2893.4,sponge imports (production withheld)
+Neodymium,2096.7,621.2,207.1,"REO (compounds/metals prod + imports) x 0.23 (NdPr/TREO, Mt Weld ore; Hellman 2023) - upper bound for Nd alone"
+Praseodymium,2096.7,621.2,207.1,REO x 0.23 (NdPr/TREO) - upper bound for Pr alone
+Dysprosium,91.2,27.0,9.0,"REO x 0.01 (Dy+Tb/TREO, Mt Weld) - upper bound for Dy alone"

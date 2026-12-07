@@ -1,0 +1,32 @@
+{
+ "cap30": {
+  "Aluminum": 2147220.0,
+  "Cobalt": 3723.3,
+  "Gallium": 2.8,
+  "Graphite": 18468.2,
+  "Lithium": 4746.6,
+  "Manganese": 205893.8,
+  "Nickel": 66300.8,
+  "Silicon": 73588.5,
+  "Tin": 12069.2,
+  "Titanium": 8680.1,
+  "Neodymium": 621.2,
+  "Praseodymium": 621.2,
+  "Dysprosium": 27.0
+ },
+ "cap10": {
+  "Aluminum": 715740.0,
+  "Cobalt": 1241.1,
+  "Gallium": 0.9,
+  "Graphite": 6156.1,
+  "Lithium": 1582.2,
+  "Manganese": 68631.2,
+  "Nickel": 22100.3,
+  "Silicon": 24529.5,
+  "Tin": 4023.1,
+  "Titanium": 2893.4,
+  "Neodymium": 207.1,
+  "Praseodymium": 207.1,
+  "Dysprosium": 9.0
+ }
+}

@@ -1,0 +1,9 @@
+element,share_of_REO,basis,year,source,url,page_or_table,notes
+Nd+Pr (combined; individual Nd and Pr NOT given),0.23,ore distribution (Mt Weld primary deposit; NdPr/TREO),2023,"Hellman P.L. (2023) Rare Earths - Assessment of Ionic Adsorbed Deposits, SMEDG talk April 2023 (slide data; S China data from Chi and Tian 2008)",https://smedg.org.au/wp-content/uploads/2023/05/Phillip-Hellman-Rare-Earths-Assessment-of-Ionic-Adsorbed-Deposits.pdf,slide 6 (Primary Mt Weld vs Chinese IAD comparison),"Mt Weld: 23% NdPr/TREO and 24% Mag/TREO (Mag=Nd+Pr+Dy+Tb); slide text order is ambiguous between the 10.8% and 4.8% TREO Mt Weld cases but both read 23%/24%. Ore-level not production-weighted."
+Dy+Tb (combined; derived = Mag/TREO - NdPr/TREO),0.01,ore distribution (Mt Weld; derived),2023,same as above,same as above,slide 6,"24% - 23% = ~1%. Derived by me by subtraction; not a printed number. Dy and Tb not separable."
+Nd+Pr (combined),0.26-0.27,ore distribution (S China ionic-adsorption clay; NdPr/TREO),2023,"Hellman 2023 citing Chi and Tian 2008",same as above,slide 6,"0.097% TREO deposit: 26% NdPr; 0.23% TREO deposit: 27% NdPr; Mag/TREO 31% for both."
+Dy+Tb (combined; derived),0.04-0.05,ore distribution (S China IAD; derived),2023,same as above,same as above,slide 6,"31% - 26/27% = 4-5%. Derived by subtraction."
+Nd,NA,NA,NA,Fernandez V. (2017) Rare-earth elements market: a historical and financial perspective. Resources Policy 53:26-45 (cited as ref 105 by Yao et al. 2025),https://doi.org/10.1016/j.resourpol.2017.05.010,NOT RETRIEVED (paywalled; ScienceDirect 403),"Table with 'average elemental proportions' of REO from various source minerals is what Yao et al. used; values still unknown."
+Pr,NA,NA,NA,same,same,NOT RETRIEVED,
+Dy,NA,NA,NA,same,same,NOT RETRIEVED,
+Tb,NA,NA,NA,same,same,NOT RETRIEVED,

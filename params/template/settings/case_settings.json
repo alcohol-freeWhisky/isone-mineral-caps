@@ -1,0 +1,7 @@
+{
+  "PeriodLengths": [
+    25
+  ],
+  "DiscountRate": 0.045,
+  "SolutionAlgorithm": "Monolithic"
+}
