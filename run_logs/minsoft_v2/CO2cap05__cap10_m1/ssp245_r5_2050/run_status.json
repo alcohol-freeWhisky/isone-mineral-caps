@@ -1,0 +1,8 @@
+{
+    "status": "OK",
+    "case_path": "$ISONE_WORK/minsoft_v2/CO2cap05__cap10_m1/ssp245_r5_2050",
+    "timestamp": "2026-11-30T04:01:52.987",
+    "elapsed_seconds": 596.867,
+    "output_path": "$ISONE_WORK/minsoft_v2/CO2cap05__cap10_m1/ssp245_r5_2050/results_001",
+    "termination_status": "OPTIMAL"
+}

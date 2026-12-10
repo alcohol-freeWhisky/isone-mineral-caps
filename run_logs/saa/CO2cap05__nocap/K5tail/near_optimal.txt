@@ -1,0 +1,1 @@
+accepted barrier solution: Sub-optimal termination, objective 1.81253205e11, primal/dual 1.81253204e11/1.81253203e11 (rel gap ~1e-9); robust retry cancelled 2026-11-29 13:44

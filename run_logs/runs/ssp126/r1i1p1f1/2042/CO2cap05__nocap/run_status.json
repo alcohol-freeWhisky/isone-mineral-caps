@@ -1,0 +1,8 @@
+{
+    "status": "OK",
+    "case_path": "$ISONE_WORK/runs/ssp126/r1i1p1f1/2042/CO2cap05__nocap",
+    "timestamp": "2026-11-27T13:10:51.514",
+    "elapsed_seconds": 1091.518,
+    "output_path": "$ISONE_WORK/runs/ssp126/r1i1p1f1/2042/CO2cap05__nocap/results_001",
+    "termination_status": "OPTIMAL"
+}

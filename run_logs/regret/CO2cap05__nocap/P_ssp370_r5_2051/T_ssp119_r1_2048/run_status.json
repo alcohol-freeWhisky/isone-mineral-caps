@@ -1,0 +1,8 @@
+{
+    "status": "OK",
+    "case_path": "$ISONE_WORK/regret/CO2cap05__nocap/P_ssp370_r5_2051/T_ssp119_r1_2048",
+    "timestamp": "2026-11-29T04:59:28.329",
+    "elapsed_seconds": 317.696,
+    "output_path": "$ISONE_WORK/regret/CO2cap05__nocap/P_ssp370_r5_2051/T_ssp119_r1_2048/results_001",
+    "termination_status": "OPTIMAL"
+}

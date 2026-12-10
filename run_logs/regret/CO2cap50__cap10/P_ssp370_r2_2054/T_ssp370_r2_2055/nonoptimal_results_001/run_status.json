@@ -1,0 +1,8 @@
+{
+    "status": "OK",
+    "case_path": "$ISONE_WORK/regret/CO2cap50__cap10/P_ssp370_r2_2054/T_ssp370_r2_2055",
+    "timestamp": "2026-11-29T03:09:27.884",
+    "elapsed_seconds": 285.589,
+    "output_path": "$ISONE_WORK/regret/CO2cap50__cap10/P_ssp370_r2_2054/T_ssp370_r2_2055/results_001",
+    "termination_status": "LOCALLY_SOLVED"
+}

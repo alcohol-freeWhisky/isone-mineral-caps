@@ -1,0 +1,3 @@
+near-optimal (Gurobi LOCALLY_SOLVED), accepted 2026-11-27.
+Fast barrier, crossover retry and robust barrier (BarHomogeneous/NumericFocus2) all failed to certify OPTIMAL for this numerically ill-conditioned case;
+objectives agree to 6 significant digits across algorithms (~1.12302e11). Using barrier solution in results_001 (objective 1.1230242372377116e11).

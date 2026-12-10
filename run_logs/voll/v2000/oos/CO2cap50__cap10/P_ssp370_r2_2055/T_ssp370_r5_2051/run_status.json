@@ -1,0 +1,8 @@
+{
+    "status": "OK",
+    "case_path": "$ISONE_WORK/voll/v2000/oos/CO2cap50__cap10/P_ssp370_r2_2055/T_ssp370_r5_2051",
+    "timestamp": "2026-11-30T06:23:09.369",
+    "elapsed_seconds": 249.602,
+    "output_path": "$ISONE_WORK/voll/v2000/oos/CO2cap50__cap10/P_ssp370_r2_2055/T_ssp370_r5_2051/results_001",
+    "termination_status": "OPTIMAL"
+}

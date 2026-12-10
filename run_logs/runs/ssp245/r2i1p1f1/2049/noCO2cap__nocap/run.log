@@ -1,0 +1,60 @@
+2026-11-27 11:38:48 | INFO | 1 | MacroEnergy | run_tools.jl:158 | Running case at $ISONE_WORK/runs/ssp245/r2i1p1f1/2049/noCO2cap__nocap
+2026-11-27 11:38:48 | INFO | 1 | MacroEnergy | user_additions.jl:78 |  ++ Loading user additions from $ISONE_WORK/runs/ssp245/r2i1p1f1/2049/noCO2cap__nocap/user_additions
+2026-11-27 11:38:48 | INFO | 1 | MacroEnergy | user_additions.jl:114 |  ++ Successfully loaded user additions.
+2026-11-27 11:38:48 | INFO | 1 | MacroEnergy | user_additions.jl:122 |  ++ Added user assets: 0
+2026-11-27 11:38:50 | INFO | 1 | MacroEnergy | load_stages_data.jl:40 | Loading case from $ISONE_WORK/runs/ssp245/r2i1p1f1/2049/noCO2cap__nocap/system_data.json
+2026-11-27 11:38:50 | INFO | 1 | MacroEnergy | load_system_data.jl:17 | Loading system data
+2026-11-27 11:38:50 | INFO | 1 | MacroEnergy | load_system_data.jl:25 | Done loading system data. It took 0.01 seconds
+2026-11-27 11:38:50 | INFO | 1 | MacroEnergy | load_stages_data.jl:23 | Done loading case data. It took 0.01 seconds
+2026-11-27 11:38:50 | INFO | 1 | MacroEnergy | case.jl:16 | *** Generating case ***
+2026-11-27 11:38:50 | INFO | 1 | MacroEnergy | case_settings.jl:115 | Configuring case from settings/case_settings.json
+2026-11-27 11:38:50 | INFO | 1 | MacroEnergy | case_settings.jl:133 | Configuring case
+2026-11-27 11:38:50 | INFO | 1 | MacroEnergy | case_settings.jl:163 |  -- Setting solution algorithm
+2026-11-27 11:38:50 | INFO | 1 | MacroEnergy | case_settings.jl:180 |  -- Solution algorithm set to MacroEnergy.Monolithic()
+2026-11-27 11:38:50 | INFO | 1 | MacroEnergy | case_settings.jl:185 |  -- Setting expansion horizon
+2026-11-27 11:38:50 | INFO | 1 | MacroEnergy | case_settings.jl:194 |  -- Expansion horizon set to MacroEnergy.PerfectForesight()
+2026-11-27 11:38:50 | INFO | 1 | MacroEnergy | case.jl:31 | Generating systems
+2026-11-27 11:38:50 | INFO | 1 | MacroEnergy | generate_system.jl:18 | Generating system
+2026-11-27 11:38:53 | INFO | 1 | MacroEnergy | load_commodities.jl:299 |  ++ Added user commodities: 0 top-level, 0 subcommodities
+2026-11-27 11:38:53 | WARN | 1 | MacroEnergy | load_time_data.jl:203 | Using default weights = 1 as no period map provided and each period maps to itself
+2026-11-27 11:38:53 | WARN | 1 | MacroEnergy | load_time_data.jl:203 | Using default weights = 1 as no period map provided and each period maps to itself
+2026-11-27 11:38:53 | WARN | 1 | MacroEnergy | load_time_data.jl:203 | Using default weights = 1 as no period map provided and each period maps to itself
+2026-11-27 11:38:53 | WARN | 1 | MacroEnergy | load_time_data.jl:203 | Using default weights = 1 as no period map provided and each period maps to itself
+2026-11-27 11:38:53 | WARN | 1 | MacroEnergy | load_time_data.jl:203 | Using default weights = 1 as no period map provided and each period maps to itself
+2026-11-27 11:38:53 | WARN | 1 | MacroEnergy | load_time_data.jl:203 | Using default weights = 1 as no period map provided and each period maps to itself
+2026-11-27 11:38:54 | INFO | 1 | MacroEnergy | generate_system.jl:56 | Done generating system. It took 3.5 seconds
+2026-11-27 11:38:54 | INFO | 1 | MacroEnergy | case.jl:65 |  -- Discounting fixed costs for period 1
+2026-11-27 11:38:54 | INFO | 1 | MacroEnergy | case.jl:68 |  -- Computing retirement case for period 1
+2026-11-27 11:38:54 | INFO | 1 | MacroEnergy | case.jl:50 | *** Done generating case. It took 3.51 seconds ***
+2026-11-27 11:38:54 | INFO | 1 | MacroEnergy | solver.jl:144 | *** Running simulation with Perfect Foresight expansion horizon and Monolithic solution algorithm ***
+2026-11-27 11:38:54 | INFO | 1 | MacroEnergy | generate_model.jl:2 | *** Generating monolithic model ***
+2026-11-27 11:38:54 | INFO | 1 | MacroEnergy | generate_model.jl:13 | Generating model
+2026-11-27 11:38:54 | INFO | 1 | MacroEnergy | generate_model.jl:165 |  -- Period 1
+2026-11-27 11:38:54 | INFO | 1 | MacroEnergy | generate_model.jl:172 |  -- Adding linking variables
+2026-11-27 11:38:54 | INFO | 1 | MacroEnergy | generate_model.jl:175 |  -- Defining available capacity
+2026-11-27 11:38:54 | INFO | 1 | MacroEnergy | generate_model.jl:178 |  -- Generating planning model
+2026-11-27 11:38:54 | INFO | 1 | MacroEnergy | generate_model.jl:186 |  -- Including age-based retirements
+2026-11-27 11:38:54 | INFO | 1 | MacroEnergy | generate_model.jl:148 |  -- Generating operational model
+2026-11-27 11:39:47 | INFO | 1 | MacroEnergy | scaling.jl:152 | Scaling constraints and RHS
+2026-11-27 11:40:15 | INFO | 1 | MacroEnergy | generate_model.jl:31 |  -- Model generation complete, it took 80.6349470615387 seconds
+2026-11-27 11:46:43 | INFO | 1 | MacroEnergy | write_outputs.jl:14 | Writing results for period 1
+2026-11-27 11:46:43 | INFO | 1 | MacroEnergy | write_capacity.jl:72 | Writing capacity results to $ISONE_WORK/runs/ssp245/r2i1p1f1/2049/noCO2cap__nocap/results_001/results/capacity.csv
+2026-11-27 11:46:43 | INFO | 1 | MacroEnergy | write_cost.jl:36 | Writing total discounted costs to $ISONE_WORK/runs/ssp245/r2i1p1f1/2049/noCO2cap__nocap/results_001/results/costs.csv
+2026-11-27 11:46:45 | INFO | 1 | MacroEnergy | write_cost.jl:79 | Writing total undiscounted costs to $ISONE_WORK/runs/ssp245/r2i1p1f1/2049/noCO2cap__nocap/results_001/results/undiscounted_costs.csv
+2026-11-27 11:46:50 | INFO | 1 | MacroEnergy | write_cost.jl:590 | Writing detailed discounted costs by type to $ISONE_WORK/runs/ssp245/r2i1p1f1/2049/noCO2cap__nocap/results_001/results/costs_by_type.csv
+2026-11-27 11:46:52 | INFO | 1 | MacroEnergy | write_cost.jl:598 | Writing detailed discounted costs by zone to $ISONE_WORK/runs/ssp245/r2i1p1f1/2049/noCO2cap__nocap/results_001/results/costs_by_zone.csv
+2026-11-27 11:46:53 | INFO | 1 | MacroEnergy | write_cost.jl:590 | Writing detailed undiscounted costs by type to $ISONE_WORK/runs/ssp245/r2i1p1f1/2049/noCO2cap__nocap/results_001/results/undiscounted_costs_by_type.csv
+2026-11-27 11:46:55 | INFO | 1 | MacroEnergy | write_cost.jl:598 | Writing detailed undiscounted costs by zone to $ISONE_WORK/runs/ssp245/r2i1p1f1/2049/noCO2cap__nocap/results_001/results/undiscounted_costs_by_zone.csv
+2026-11-27 11:46:55 | INFO | 1 | MacroEnergy | write_capex.jl:40 | Writing CAPEX results to $ISONE_WORK/runs/ssp245/r2i1p1f1/2049/noCO2cap__nocap/results_001/results/capex.csv
+2026-11-27 11:46:55 | INFO | 1 | MacroEnergy | write_embodied_commodities.jl:54 | Writing embodied commodity results to $ISONE_WORK/runs/ssp245/r2i1p1f1/2049/noCO2cap__nocap/results_001/results/embodied_commodities.csv
+2026-11-27 11:46:55 | INFO | 1 | MacroEnergy | write_embodied_commodity_budgets.jl:89 | Writing embodied commodity budgets to $ISONE_WORK/runs/ssp245/r2i1p1f1/2049/noCO2cap__nocap/results_001/results/embodied_commodity_budgets.csv
+2026-11-27 11:46:55 | INFO | 1 | MacroEnergy | write_flow.jl:66 | Writing flow results to $ISONE_WORK/runs/ssp245/r2i1p1f1/2049/noCO2cap__nocap/results_001/results/flows.csv
+2026-11-27 11:47:04 | INFO | 1 | MacroEnergy | write_non_served_demand.jl:44 | Writing non-served demand results to $ISONE_WORK/runs/ssp245/r2i1p1f1/2049/noCO2cap__nocap/results_001/results/non_served_demand.csv
+2026-11-27 11:47:04 | INFO | 1 | MacroEnergy | write_storage_level.jl:58 | Writing storage level results to $ISONE_WORK/runs/ssp245/r2i1p1f1/2049/noCO2cap__nocap/results_001/results/storage_level.csv
+2026-11-27 11:47:05 | INFO | 1 | MacroEnergy | write_curtailment.jl:44 | Writing curtailment results to $ISONE_WORK/runs/ssp245/r2i1p1f1/2049/noCO2cap__nocap/results_001/results/curtailment.csv
+2026-11-27 11:47:07 | INFO | 1 | MacroEnergy | write_time_weights.jl:49 | Writing time weights to $ISONE_WORK/runs/ssp245/r2i1p1f1/2049/noCO2cap__nocap/results_001/results/time_weights.csv
+2026-11-27 11:47:07 | INFO | 1 | MacroEnergy | write_duals.jl:39 | Writing constraint dual values to $ISONE_WORK/runs/ssp245/r2i1p1f1/2049/noCO2cap__nocap/results_001/results
+2026-11-27 11:47:07 | INFO | 1 | MacroEnergy | write_duals.jl:83 | Writing balance constraint dual values to $ISONE_WORK/runs/ssp245/r2i1p1f1/2049/noCO2cap__nocap/results_001/results
+2026-11-27 11:47:07 | INFO | 1 | MacroEnergy | write_duals.jl:177 | Writing CO2 cap constraint dual values to $ISONE_WORK/runs/ssp245/r2i1p1f1/2049/noCO2cap__nocap/results_001/results
+2026-11-27 11:47:07 | INFO | 1 | MacroEnergy | write_duals.jl:228 | No CO2 cap constraints found to export
+2026-11-27 11:47:07 | INFO | 1 | MacroEnergy | write_outputs.jl:320 | Writing objective value to $ISONE_WORK/runs/ssp245/r2i1p1f1/2049/noCO2cap__nocap/results_001/results/objective_value.csv

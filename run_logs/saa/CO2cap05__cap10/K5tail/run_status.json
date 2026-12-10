@@ -1,0 +1,8 @@
+{
+    "status": "OK",
+    "case_path": "$ISONE_WORK/saa/CO2cap05__cap10/K5tail",
+    "timestamp": "2026-11-29T11:43:18.272",
+    "elapsed_seconds": 10571.868,
+    "output_path": "$ISONE_WORK/saa/CO2cap05__cap10/K5tail/results_001",
+    "termination_status": "OPTIMAL"
+}

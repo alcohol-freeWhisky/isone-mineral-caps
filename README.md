@@ -3,7 +3,7 @@
 Code for a study of how limits on critical minerals change the least-cost 2050 grid of ISO New England (ISO-NE), planned separately for each of 260 simulated weather-years.
 Authors: Daniel Xue and Ziqi Wei.
 
-This repository holds code and model parameters only. Climate data, model outputs and figures are not included.
+This repository holds code, model parameters and the solver log and status of every reported run (`run_logs/`). Climate data, model outputs and figures are not included.
 
 ## What the code does
 
@@ -27,6 +27,7 @@ climate/                   CMIP6 -> hourly capacity factors
 model/                     case generation, Macro run driver, SLURM workers, result collection
 analysis/                  statistics, figures, per-run workbook
 poster/                    poster figures and pptx build
+run_logs/                  Macro log and status of every reported run, index.csv
 ```
 
 ## Requirements
@@ -144,3 +145,18 @@ A few cases did not reach an optimal status with the default settings and were a
 - The mineral cap for each mineral is US supply (2020 to 2024 mean, held flat) × New England share 3.95% × 30% or 10% for energy use × 25 years, simplified from Yao et al. See `params/mineral_caps/README.md`.
 - The three battery chemistries (LFP, sodium-ion, NMC) have identical costs, so without a mineral cap the split between them is arbitrary.
 - Costs are 25-year discounted totals, as reported by Macro.
+
+## Run logs
+
+`run_logs/` holds, for every reported run, the Macro log (`run.log`) and status (`run_status.json`), and a note (`near_optimal.txt`) where a run was accepted as near-optimal. Cluster paths are replaced by `$ISONE_WORK`. The folders mirror the work directory:
+
+| Folder | Runs | Contents |
+|---|---|---|
+| `runs/` | 2,340 | single-year plans, `<ssp>/<member>/<year>/<co2>__<mineral cap>` |
+| `saa/` | 6 | multi-year plans, `<cell>/K5` and `<cell>/K5tail` |
+| `regret/` | 360 | fixed plans in other test years, strict CO2 limit, `<cell>/P_<plan>/T_<test year>` |
+| `regret_soft/` | 360 | the same with a CO2 fee |
+| `minsoft_v2/` | 60 | buying tonnes above the 10% cap at 1, 10 and 100 times market price |
+| `voll/` | 662 | plans and fixed-plan runs at outage costs of $2,000 and $50,000/MWh |
+
+`index.csv` has one row per run with its termination status, solve time and whether it was accepted as near-optimal. Rows with `attempt` other than `final` are earlier solves (`nonoptimal_results_NNN`) that ended LOCALLY_SOLVED and were then solved again. Every final run is OPTIMAL or accepted as near-optimal, and none failed. The SLURM worker logs are not included.

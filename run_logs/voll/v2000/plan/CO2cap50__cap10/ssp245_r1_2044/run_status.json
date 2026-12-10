@@ -1,0 +1,8 @@
+{
+    "status": "OK",
+    "case_path": "$ISONE_WORK/voll/v2000/plan/CO2cap50__cap10/ssp245_r1_2044",
+    "timestamp": "2026-11-30T03:57:16.792",
+    "elapsed_seconds": 834.563,
+    "output_path": "$ISONE_WORK/voll/v2000/plan/CO2cap50__cap10/ssp245_r1_2044/results_001",
+    "termination_status": "OPTIMAL"
+}
